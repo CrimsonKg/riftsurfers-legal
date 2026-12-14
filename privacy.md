@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # RiftSurfers privacy policy
 
-Last updated: 9 December 2026
+Last updated: 14 December 2026
 
 RiftSurfers ("the game") is made by CrimsonKg ("we"). This page explains what information the game uses.
 
@@ -15,7 +15,8 @@ RiftSurfers ("the game") is made by CrimsonKg ("we"). This page explains what in
 - The game shows an ad only when you choose to watch one for a reward, never by itself, and never to players under 13. We record how you play only if you say yes, and you can say no and play exactly the same game.
 - We never sell or share information that identifies you. If you say yes, records of how you play help us improve the game and, for players 18 and over, may help robotics research.
 - Your progress is saved on your device, and in your own iCloud (iPhone) or Google account backup (Android), so it comes back if you reinstall the game. We cannot see either copy.
-- If you buy something in the game, Apple or Google takes the payment. We never see your payment details, and nothing about what you buy is sent to us.
+- If you buy something in the game, Apple or Google takes the payment. We never see your payment details. If you are 13 or over, the game tells us which item was bought, with no price, receipt or account, so we can count what sells.
+- If you are 13 or over, the game counts how it is played (when it is opened and for how long, runs started and finished, ads watched, items bought) under a random key that is not linked to you, so we can see how many people play and keep the game working well.
 - If you play online with friends, use friends or the leaderboard, or share your play, the game signs in to a service from Unity anonymously, so our server can tell one device from another.
 - If you are 13 or over, your best run appears on the game's leaderboard under the player name you chose, unless you turn this off in Settings.
 - If you are 13 or over, you can add friends in the game. Only people you have both said yes to see your player name, and whether you are online and what you are playing.
@@ -95,13 +96,19 @@ To show an ad, Google receives your device's advertising identifier (on Android)
 
 Things in the shop are bought through the App Store on an iPhone or iPad and through Google Play on an Android device, with your Apple or Google account. Apple or Google takes the payment, under its own terms and privacy policy, and we never see your card, your billing details or your account.
 
-To know what you have bought, the game asks the App Store or Google Play when it opens and when you tap RESTORE PURCHASES. The store tells your device which of the game's items your account owns, and the game checks on your device that each purchase really came from the store before handing it over. This stays on your device: we do not receive or keep a record of your purchases, and nothing about them is sent to us or to anyone else. Your device keeps what you bought in your saved progress, and the store keeps the purchase with your account, so you get it back on a new device signed in to the same account.
+To know what you have bought, the game asks the App Store or Google Play when it opens and when you tap RESTORE PURCHASES. The store tells your device which of the game's items your account owns, and the game checks on your device that each purchase really came from the store before handing it over. This stays on your device. If you are 13 or over, the game also tells us which item was bought and when, as part of the play counts below, with no price, receipt or account; for players under 13 nothing about purchases is sent to us. Nothing about your purchases is sent to anyone else. Your device keeps what you bought in your saved progress, and the store keeps the purchase with your account, so you get it back on a new device signed in to the same account.
 
 Refunds are handled by Apple (reportaproblem.apple.com) and Google (the Google Play order history), not by us. On an iPhone, a parent's Ask to Buy approval works as usual: the item arrives once it is approved.
 
+## Counting how the game is played
+
+If you are 13 or over, the game sends us a short note when it is opened and put away (and how long it was open), when a run starts and ends (the planet, how many played, whether it was won and how long it lasted), when you watch an ad for a reward (which reward), and when you buy something (which item, never the price). Each note carries the game's version, your device type (iPhone or Android) and a random key made up by the game, which is not linked to you and is not any of the other keys on this page. We use these notes only to count things: how many people play each day, how long they play, whether they come back, and which rewards and items are popular. We do not share them with anyone, and nothing in them is shown to other players.
+
+Players under 13, and players who have not said their age, send none. We store the notes with Supabase, as above, and delete them after 13 months. Settings ▸ ONLINE DATA ▸ DELETE deletes all of them (below).
+
 ## Unity's sign-in, and playing online with friends
 
-The game uses Unity Gaming Services, run by Unity Technologies, in two ways: to connect devices on different networks when you tap to host or join an online game, and to sign in anonymously, which our server asks for before it answers. The sign-in happens the first time you play online, or the game reaches our server for friends, the leaderboard (including only looking at it) or shared play. To do this:
+The game uses Unity Gaming Services, run by Unity Technologies, in two ways: to connect devices on different networks when you tap to host or join an online game, and to sign in anonymously, which our server asks for before it answers. The sign-in happens the first time you play online, or the game reaches our server for friends, the leaderboard (including only looking at it), play counts or shared play. To do this:
 
 - The game signs in anonymously. Unity gives your copy of the game a random player id. It is not linked to your name or to any account, and it is stored on your device so the same id is used next time.
 - With each request to our server the game sends the sign-in token Unity gave it. Our server checks that it is genuine, and keeps a scrambled fingerprint of the random player id, with a count of requests, for at most a day, to limit how often one device can send. It is not stored with your friends, leaderboard or play records.
@@ -121,7 +128,7 @@ The game does not knowingly collect personal information from anyone, including 
 
 Step-by-step instructions are also on the [delete your data](../delete-data/) page.
 
-**Settings ▸ GAME ▸ ONLINE DATA ▸ DELETE** deletes everything our server holds about you: your friend code, name, friends list, friend requests, invitations, blocks and reports; your leaderboard line, every run you sent and the players you blocked there; and every play record you shared, with its file. Records waiting on your device are deleted at once. If your device is offline, the request waits on it and is sent as soon as it is back online. Your progress and settings stay on your device, and the game carries on under new random keys (you get a new friend code, so friends add you again). Turning sharing off, or SHOW MY NAME off, deletes just that part.
+**Settings ▸ GAME ▸ ONLINE DATA ▸ DELETE** deletes everything our server holds about you: your friend code, name, friends list, friend requests, invitations, blocks and reports; your leaderboard line, every run you sent and the players you blocked there; every play record you shared, with its file; and every play count note. Records and notes waiting on your device are deleted at once. If your device is offline, the request waits on it and is sent as soon as it is back online. Your progress and settings stay on your device, and the game carries on under new random keys (you get a new friend code, so friends add you again). Turning sharing off, or SHOW MY NAME off, deletes just that part.
 
 Deleting the game from your device removes any records waiting to be sent and the anonymous player id stored on it, but not what we already hold: delete your online data in Settings first. It removes your saved progress from the device, but not the copy in your iCloud or Google backup, so that reinstalling brings it back. To start again from nothing, use ERASE PROGRESS in the game's Settings before deleting it: that also empties the iCloud copy. Your Google backup is kept and replaced by Android as it sees fit, and you can delete it in your Google account. What you bought stays with your Apple or Google account, and comes back with RESTORE PURCHASES. To ask about information held by Unity, see Unity's privacy policy above, or contact us and we will pass the request on.
 
